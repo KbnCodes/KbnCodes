@@ -70,9 +70,3 @@ Most of my work over the past few years has been in **private and client reposit
 <p align="center">
   <i>Public repos here are older experiments — the contribution graph reflects ongoing private work.</i>
 </p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KbnCodes&style=flat-square&color=blue" alt="Profile views"/>
-</p>
