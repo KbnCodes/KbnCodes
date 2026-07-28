@@ -9,13 +9,17 @@
 
 ---
 
-### 🔒 Where's the code?
+### 🚀 What I Do
 
-Most of my work over the past few years has been in **private and client repositories** — production systems I can't publish, but I'm always happy to walk through architecture, decisions, and outcomes in a conversation.
+Senior full-stack engineer with **6+ years** of experience designing and shipping production systems for startups and clients — from architecture through deployment.
 
-- 💼 Currently building: **production systems on AWS (private/client work)**
-- 🧠 6+ years shipping production software across startups and client projects
-- 💬 Ask me about: React architecture, Node.js/NestJS APIs, AWS infrastructure, AI agent automation, TypeScript at scale
+- 🏗️ **Full-stack product engineering** — React/Next.js frontends, Node.js/NestJS & Django APIs, PostgreSQL/MongoDB/Redis data layers
+- ☁️ **Cloud-native infrastructure on AWS** — containerized with Docker, automated with GitHub Actions CI/CD
+- 🤖 **AI automation & agents** — n8n workflows, LLM integrations (OpenAI, Claude, LangChain), Model Context Protocol tooling
+- 📱 **Mobile development** — cross-platform apps with React Native, Expo & Flutter
+- 💳 **Domain experience** — e-commerce, SaaS platforms, and payment integrations (Stripe)
+
+💬 Ask me about: React architecture, Node.js/NestJS APIs, AWS infrastructure, AI agent automation, TypeScript at scale
 
 ### 🛠️ Tech Stack
 
@@ -67,6 +71,6 @@ Most of my work over the past few years has been in **private and client reposit
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KbnCodes&layout=compact&hide_border=true&langs_count=6" alt="Top languages" height="160"/>
 </p>
 
-<p align="center">
-  <i>Public repos here are older experiments — the contribution graph reflects ongoing private work.</i>
-</p>
+---
+
+> 🔒 **A note on the code:** most of my recent work lives in **private and client repositories** — the public repos here are older experiments, while the contribution graph reflects ongoing private work. Always happy to walk through architecture, decisions, and outcomes in a conversation.
