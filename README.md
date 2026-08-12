@@ -1,6 +1,6 @@
 <!-- Profile README for KbnCodes — special repo: KbnCodes/KbnCodes -->
 
-<h1 align="center">Hi, I'm Kbn, and I code. 👋</h1>
+<h1 align="center">Hi, I'm Muhammed Kuthubudheen, and I code. 👋</h1>
 
 <p align="center">
   <b>Senior Full-Stack Engineer · 6+ Years Experience</b><br/>
